@@ -1,0 +1,14 @@
+name: 'CI/CD Optimizer'
+description: 'ワークフロー実行履歴を分析し最適化の提案を行うAction'
+author: 'hihutuka'
+inputs:
+  github-token:
+    description: 'GitHub Token'
+    required: true
+  days-to-analyze:
+    description: 'Number of days to analyze'
+    required: false
+    default: '14'
+runs:
+  using: 'node20'
+  main: 'src/index.js'
